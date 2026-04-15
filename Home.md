@@ -1,4 +1,4 @@
-🐝### ### ** Beehive Monitoring System**
+### ** Beehive Monitoring System**
 
 ## Overview
 The Beehive Monitoring System is a low-power, long-range IoT solution designed to monitor hive health in remote environments.
