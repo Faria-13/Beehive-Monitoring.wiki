@@ -1,6 +1,6 @@
 _‐ This will be Drew's Intro and will have links to all pages_
 
-### ** Beehive Monitoring System**
+# Beehive Monitoring System
 
 ## Overview
 The Beehive Monitoring System is a low-power, long-range IoT solution designed to monitor hive health in remote environments.
@@ -19,15 +19,6 @@ The system collects environmental data (temperature, humidity, CO₂, pressure) 
 
 ---
 
-## System Architecture
-[Sensor Node] → [LoRaWAN] → [Gateway] → [Backend/API] → [Database]
-
----
-
-## Repository Structure (Relevant)
-- `ESP32 / Firmware` → Sensor node logic and transmission  
-- `Backend / Edge Functions` → Payload parsing and ingestion  
-- `Database` → Supabase schema and storage  
 
 ---
 
