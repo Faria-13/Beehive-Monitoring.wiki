@@ -1,5 +1,3 @@
-# Known Issues & Limitations
-
 ## Solar and Battery Instability
 
 The current power system demonstrated instability during testing and deployment due to limitations in the solar charging component.
