@@ -42,7 +42,7 @@ Impact:
 
 Limitation:
 
-The system currently lacks adaptive mechanisms (e.g., retry strategies, antenna optimization, or dynamic placement adjustments) to ensure consistent LoRaWAN connectivity in constrained environments.
+The system may be stuck in a join loop until antenna or code is optimized.
 
 ---
 
