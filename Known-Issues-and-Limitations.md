@@ -1,22 +1,29 @@
+# Known Issues & Limitations
+
 ## Solar and Battery Instability
 
-The current power system exhibited instability during testing and deployment. The solar panel used in the system provided insufficient and inconsistent charging under real-world conditions.
+The current power system demonstrated instability during testing and deployment due to limitations in the solar charging component.
 
 Key observations:
 
-* The solar panel output was not always sufficient to maintain battery charge levels
-* Charging performance degraded significantly during low-light conditions (cloud cover, shade, seasonal variation)
-* The ESP32 node occasionally experienced reduced uptime or unreliable operation due to insufficient power
+* The solar panel used in the system provided inconsistent charging performance under real-world conditions
+* Charging efficiency decreased significantly during low-light conditions (cloud cover, shade, seasonal variation)
+* The ESP32 node may experience reduced uptime if battery charge is not maintained
+
+Important note:
+
+* The system is designed to meet the project requirement of operating for up to one year on battery power without manual intervention
+* However, the quality and efficiency of the selected solar panel may limit its ability to consistently maintain battery levels over long-term deployment
 
 Impact:
 
-* Reduced reliability of continuous data collection
-* Increased need for manual intervention or battery replacement
-* Potential deviation from the project requirement of long-term unattended operation
+* Potential long-term degradation of battery charge if solar input is insufficient
+* Increased likelihood of maintenance or battery replacement in extended deployments
+* Reduced reliability in environments with limited sunlight exposure
 
 Limitation:
 
-The selected solar panel and charging configuration are not optimized for sustained outdoor deployment in variable climates and may require redesign or higher-capacity components.
+While the system is capable of long-duration operation, the current solar implementation is not optimal and may hinder performance in future deployments. A higher-quality or higher-capacity solar solution would improve system reliability.
 
 ---
 
@@ -38,7 +45,7 @@ Impact:
 
 Limitation:
 
-The system currently lacks adaptive mechanisms (e.g., retry strategies, alternative placement strategies, or antenna optimization) to ensure consistent LoRaWAN connectivity in constrained environments.
+The system currently lacks adaptive mechanisms (e.g., retry strategies, antenna optimization, or dynamic placement adjustments) to ensure consistent LoRaWAN connectivity in constrained environments.
 
 ---
 
@@ -48,12 +55,12 @@ Environmental conditions significantly impacted both communication performance a
 
 Key observations:
 
-* The beehive installation is located close to the ground, limiting line-of-sight for LoRa transmission
+* The beehive installation is positioned close to the ground, limiting line-of-sight for LoRa transmission
 * Obstructions such as vegetation, terrain, and hive structure reduce signal propagation
-* Rochester’s climate introduces additional challenges:
+* Rochester’s environmental conditions introduce additional challenges:
   * Frequent cloud cover affecting solar charging
   * Rain, humidity, and temperature fluctuations impacting hardware
-  * Seasonal variability affecting both power and RF performance
+  * Seasonal variability affecting both RF performance and power generation
 
 Impact:
 
@@ -63,7 +70,7 @@ Impact:
 
 Limitation:
 
-The system is highly sensitive to deployment environment. Performance may vary significantly depending on placement, elevation, and local weather conditions.
+The system is sensitive to environmental conditions and placement. Performance may vary significantly depending on deployment location and weather patterns.
 
 ---
 
@@ -76,14 +83,14 @@ Key constraints:
 * Optimal placement requires:
   * Adequate sunlight exposure
   * Clear LoRa transmission path to gateway
-  * Physical stability and weather protection
+  * Secure and weather-resistant mounting
 * Trade-offs exist between:
   * Ideal RF placement (elevated, unobstructed)
   * Practical hive placement (ground-level, protected)
 
 Future deployments should consider:
 
-* Improved solar and battery design
-* Elevated antenna placement
-* Optimized gateway positioning
-* Environmental hardening of hardware components
+* Improved solar panel quality and power management
+* Elevated antenna positioning for better signal propagation
+* Optimized gateway placement relative to hive location
+* Enhanced weatherproofing and environmental resilience
