@@ -6,7 +6,6 @@ Key observations:
 
 * The solar panel used in the system provided inconsistent charging performance under real-world conditions
 * Charging efficiency decreased significantly during low-light conditions (cloud cover, shade, seasonal variation)
-* The ESP32 node may experience reduced uptime if battery charge is not maintained
 
 Important note:
 
