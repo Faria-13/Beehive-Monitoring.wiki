@@ -16,13 +16,6 @@ Beekeepers receive instant SMS alerts when something goes wrong and can monitor 
 - Solar-powered with 12+ month battery life
 - Role-based access control (admin and beekeeper roles)
 
----
-
-## High-Level Architecture
-```
-ESP32 Node → LoRaWAN → TTN Gateway → Edge Function → Supabase → Web App
-```
----
 
 ## Documentation Pages
 
