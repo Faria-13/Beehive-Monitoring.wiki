@@ -41,6 +41,10 @@ Beekeepers receive instant SMS alerts when something goes wrong and can monitor 
 - [9. System Administration Guide](https://github.com/Faria-13/Beehive-Monitoring/wiki/9.-System-Administration-Guide) — Installation, configuration, maintenance
 - [Testing and Validation](https://github.com/Faria-13/Beehive-Monitoring/wiki/Testing-and-Validation) — Hardware, LoRa, and data accuracy testing
 
+### Deployment Guide
+
+https://docs.google.com/document/d/e/2PACX-1vRd_OUaihN0_uo89ob_NWiHnhdSqAIYH2vMNC10n7WhsdGQicR1OigNnBtjrZyFUaKWpgFCXQhDT9PR/pub
+
 ### Reference
 - [Known Issues and Limitations](https://github.com/Faria-13/Beehive-Monitoring/wiki/Known-Issues-and-Limitations)
 - [Future Improvements](https://github.com/Faria-13/Beehive-Monitoring/wiki/Future-Improvements)
